@@ -1,0 +1,12 @@
+{
+  "sku": "DEMO-LAPTOP-001",
+  "approved_reference": "Processor: Intel Core i7\nRAM: 16GB\nStorage: 512GB SSD\nDisplay: 15.6 inch",
+  "pdp_content": "Meet the DemoBook laptop with Intel Core i7 processor, 8GB RAM, 512GB SSD and a 15.6 inch display. Contact support for details.",
+  "required_terms": "warranty, support",
+  "expected_findings": [
+    "RAM mismatch: approved reference says 16GB; PDP says 8GB",
+    "Required content term 'warranty' is missing",
+    "Visual difference between reference and staging screenshots"
+  ],
+  "note": "Fictional demo data. No real Dell product data or systems are used."
+}
